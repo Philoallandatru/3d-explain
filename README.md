@@ -5,6 +5,7 @@ ATX 整机供电、990 PRO 2 TB 拆解和 NVMe 协议演示。
 | 项目 | 入口 | 可查看的内容 |
 | --- | --- | --- |
 | ATX 整机与 990 PRO | [硬件剖视网站](atx-ssd/index.html) · [整机模型说明](atx-ssd/host-platform/README.md) | RM1000x 供电剖视、主板与显卡、4 KiB 读写、推理下钻和 SSD 叠层 |
+| RTX 5090 FE | [显卡 3D 模型](atx-ssd/index.html#atx/gpu/card) · [显卡数据路径](atx-ssd/index.html#atx/board/gpu-link/h2d/ddr5) | 双贯流散热、PCB 剖面、GB202 与 GDDR7，单步查看主机到显存的搬运 |
 | 990 PRO 2 TB | [离线 3D 查看器](ssd-model/view.html) · [模型说明](ssd-model/README.md) | SSD 爆炸展开、PCB 正反面和分层、主控及 NAND 剖视、测量依据、STEP 与 GLB |
 | NVMe 上下电 | [应用源码与说明](nvme-power-cycle/) | 带电空闲、D3cold 复电、4 KiB 读写和关机，配有寄存器、事务方向和规范出处 |
 

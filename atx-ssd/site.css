@@ -32,7 +32,7 @@ noscript a{text-decoration:underline}
   .site-nav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 12px;padding-block:6px}
   .site-nav h1{gap:5px}
   .site-sections a{flex:1;padding:7px 9px;min-height:36px}
-  .site-shortcuts{grid-column:1/-1;margin:0;justify-content:flex-end;gap:4px}
+  .site-shortcuts{grid-column:1/-1;margin:0;justify-content:flex-end;flex-wrap:wrap;gap:2px 4px}
   .site-shortcuts a{padding:3px 8px}
 }
-@media(max-width:360px){.site-nav h1::before{display:none}.site-nav{gap:5px 8px}.site-sections a{font-size:14px}}
+@media(max-width:360px){.site-nav h1::before{display:none}.site-nav{gap:5px 8px}.site-sections a{font-size:14px}.site-shortcuts a{padding-inline:4px}}

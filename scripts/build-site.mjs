@@ -23,7 +23,7 @@ try {
   await copyFile(at('nvme-power-cycle/preview.png'), inStage('nvme-power-cycle/preview.png'))
   const atxFiles = [
     'atx-ssd/index.html', 'atx-ssd/site.css', 'atx-ssd/site.js', 'atx-ssd/site-bridge.js',
-    'atx-ssd/site-embed.css', 'atx-ssd/preview.png',
+    'atx-ssd/site-embed.css', 'atx-ssd/preview.png', 'atx-ssd/rtx-5090-preview.webp',
     ...['view.html', 'README.md', 'evidence.md', 'GPU-SOURCES.md', 'atx-platform.glb', 'rtx-5090-fe.glb',
       'vendor/pc-anatomy/LICENSE.txt', 'vendor/ramulator/LICENSE.txt'].map(file => 'atx-ssd/host-platform/' + file)
   ]
