@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:,">
+  <title>SMBus · 总线实验</title>
+  <link rel="stylesheet" href="view.css">
+</head>
+<body>
+  <main class="workbench">
+    <header class="masthead">
+      <div><h1>SMBus <span>总线实验</span></h1><p>跟着两根线，读懂一次管理事务。</p></div>
+      <nav aria-label="参照资料"><a href="../index.html" id="back-to-site">硬件剖视</a><a href="https://smbus.org/specs/SMBus_3_3_1_20241020.pdf" target="_blank" rel="noopener">SMBus 3.3.1</a></nav>
+    </header>
+    <div class="controls" aria-label="实验设置">
+      <label for="scenario">实验</label><select id="scenario"></select>
+      <label class="check"><input type="checkbox" id="pec" checked> PEC</label>
+      <label class="speed">速度 <select id="speed" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+    </div>
+    <div class="layout">
+      <section class="bench" aria-label="3D 电路与波形">
+        <div class="stage" id="stage">
+          <canvas id="model" tabindex="0" aria-label="3D 开漏电路，方向键旋转，加号和减号缩放"></canvas>
+          <div class="scene-head">
+            <div class="signals" id="signals" aria-label="当前电平"></div>
+            <div class="camera"><button type="button" id="top">俯视</button><button type="button" id="reset">复位镜头</button></div>
+          </div>
+          <p id="render-message" role="status" hidden>浏览器无法渲染 3D。仍可单步查看电平与事务。</p>
+          <div class="scene-caption"><span id="drive"></span><span>功能电路示意</span></div>
+        </div>
+        <section class="scope" aria-labelledby="scope-heading">
+          <header class="scope-head">
+            <div><h2 id="scope-heading">逻辑分析</h2><p id="scope-caption">电平示意 · 横轴为展开后的时钟阶段</p></div>
+            <div class="scope-actions">
+              <button type="button" id="jump-event" hidden></button>
+              <div class="segmented" role="group" aria-label="波形范围"><button type="button" id="zoom-field" aria-pressed="true">当前字段</button><button type="button" id="zoom-all" aria-pressed="false">整个事务</button></div>
+            </div>
+          </header>
+          <canvas id="wave" aria-hidden="true"></canvas>
+          <div class="frame-controls">
+            <button type="button" id="prev" aria-label="上一步">上一步</button>
+            <button type="button" id="play" aria-pressed="false">播放</button>
+            <button type="button" id="next" aria-label="下一步">下一步</button>
+            <label for="unit" class="sr-only">单步大小</label>
+            <select id="unit"><option value="field">字段</option><option value="bit">位 / ACK</option><option value="phase">电平阶段</option></select>
+            <span id="progress"></span>
+          </div>
+          <input type="range" id="scrub" min="0" value="0" aria-label="总线回放进度">
+        </section>
+        <section class="decode" aria-labelledby="decode-heading">
+          <header><h2 id="decode-heading">事务解码</h2><span>点击字段或单个位 · MSB 先传</span></header>
+          <div id="fields" class="fields" role="group" aria-label="事务字段"></div>
+          <div id="bit-row" class="bit-row" role="group" aria-label="当前字节的各位" hidden></div>
+        </section>
+      </section>
+      <aside aria-label="事务解释">
+        <section class="inspector" aria-labelledby="field-heading">
+          <header><span id="section-ref"></span><h2 id="field-heading"></h2></header>
+          <div class="inspector-content">
+            <p id="phase" class="phase"></p><p id="reason"></p>
+            <dl id="state" class="state"></dl>
+            <section id="crc" class="crc" aria-label="PEC 校验" hidden></section>
+          </div>
+        </section>
+        <section class="reference" aria-labelledby="scenario-heading">
+          <h2 id="scenario-heading"></h2><p id="summary"></p>
+          <details><summary>线速、上拉和 SMBus / I²C</summary>
+            <p>SMBus 使用两根开漏信号线。3.3.1 定义 100 kHz、400 kHz、1 MHz 三档的电气条件。上拉、总线电容和门限一起决定边沿与采样余量。此处波形把动作分解为可见阶段，播放速度用于观察。</p>
+            <p>SMBus 与 I²C 在基本信号上有共同点。互操作仍须核对电气门限、时钟低超时和设备支持的事务；PEC、ARP 等依具体协议和设备能力。<a href="https://smbus.org/specs/SMBus_3_3_1_20241020.pdf#page=75" target="_blank" rel="noopener">规范附录 B</a></p>
+          </details>
+          <details><summary>与 SSD 管理的关系</summary>
+            <p>一些支持带外管理的 NVMe 设备可用 SMBus/I²C 承载 MCTP，再承载 NVMe-MI 管理消息。这里的通用寄存器示例用于学习总线协议。本站的 4 KiB 数据读写沿 PCIe 传输。</p>
+            <p><a href="https://nvmexpress.org/specification/nvme-mi-specification/" target="_blank" rel="noopener">NVMe-MI 规范</a> · <a href="https://www.dmtf.org/sites/default/files/standards/documents/DSP0237_1.2.0.pdf" target="_blank" rel="noopener">DMTF SMBus/I²C 绑定</a></p>
+          </details>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <noscript>请启用 JavaScript 以播放实验。</noscript>
+  <script>/*__VIEWER__*/</script>
+</body>
+</html>

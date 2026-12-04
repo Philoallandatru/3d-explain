@@ -4,6 +4,7 @@
   const views = {
     atx:{frame:document.querySelector('#atx-frame'), url:'host-platform/view.html', start:'board/power/ac-in'},
     ssd:{frame:document.querySelector('#ssd-frame'), url:'../ssd-model/view.html', start:'mounted'},
+    smbus:{frame:document.querySelector('#smbus-frame'), url:'smbus/view.html', start:'read-word/pec/0'},
   };
   const loading=document.querySelector('#site-loading');
   const nav=document.querySelector('.site-nav');
