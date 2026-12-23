@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>长江存储 PC411 · 1 TB | 微距观察台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;color:#222723;background:#f3f4f1;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+header,footer,nav,.row,.controls,label,.chip,.reading{display:flex;align-items:center}
+header,footer{padding:18px 3vw;justify-content:space-between;gap:14px}
+header{border-bottom:1px solid #daddd7}footer{border-top:1px solid #daddd7;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:24px;letter-spacing:-.7px}h1 span{font-weight:400;color:#6c716e}
+small,.num{font:12px/1.5 Consolas,monospace;letter-spacing:1.3px;color:#54635b}
+.row,.controls,label{gap:10px}.controls{flex-wrap:wrap}
+.icon{width:42px;height:42px;background:#173b33;color:#f5e9bb;border-radius:11px;padding:8px}
+nav{padding:4px;border:1px solid #d5d9d5;background:#e9ece7;gap:2px;border-radius:12px}
+button,a{font:inherit;color:inherit;cursor:pointer}
+button{white-space:nowrap;border-radius:8px;border:1px solid transparent;background:transparent;padding:9px 15px;transition:background .15s}
+button:hover{background:#dde4dc}button[aria-pressed=true]{color:#fff;background:#1c3d35}
+.controls button,#reset{border:1px solid #c7cdc6}
+main{position:relative;flex:1;min-height:1px;background:radial-gradient(ellipse at 41% 27%,#f4f4ef,#d8dcda 82%,#c6ccc9);overflow:hidden}
+canvas{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#meta,#tip,#scale,#reset{position:absolute}#meta{top:24px;left:3vw;pointer-events:none;max-width:78%;padding:5px 9px;border-radius:6px;background:#f4f6f0d4}
+#reset{top:24px;right:3vw;background:#f4f6f0e8}#tip{bottom:20px;left:3vw;font-size:13px;color:#46554f;pointer-events:none;background:#ffffffad;border-radius:5px;padding:4px 9px}
+#scale{bottom:21px;right:3vw;min-width:60px;text-align:center;pointer-events:none;font:13px Consolas;background:#ffffffcf;padding:4px 8px;border-radius:4px}
+#bar{display:block;border:1px solid;border-top:none;height:6px;margin:0 auto 5px}
+#message{position:absolute;inset:45% 5% auto;text-align:center}
+#info{position:absolute;bottom:65px;left:3vw;width:min(358px,92%);background:#fbfcfacf;backdrop-filter:blur(24px);padding:18px;border-radius:12px;box-shadow:0 8px 36px #182a2521;border:1px solid #fff}
+#info small{letter-spacing:.4px}#info h2{font-size:17px;margin:7px 0}#info p{font-size:13px;line-height:1.7;color:#414b48}
+#close{float:right;padding:1px 9px;font-size:19px}
+input{accent-color:#255a49;width:clamp(80px,10vw,164px);margin:0}output{font:13px Consolas;color:#355249;min-width:36px}
+footer a{font-size:13px;text-underline-offset:3px}
+dialog{border:0;border-radius:15px;background:#f7f8f5;max-width:92vw;width:535px;line-height:1.8}
+dialog p{margin:1em 0}dialog::backdrop{background:#0c181cc2}dialog form{text-align:right}
+.chip{gap:7px;white-space:nowrap}.chip i{width:9px;height:9px;border-radius:50%}
+#legend{position:absolute;top:75px;left:3vw;gap:14px;background:#fffffff2;padding:7px 12px;border-radius:8px;font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:1060px){header{padding:11px 3vw;flex-wrap:wrap}nav{order:3;justify-content:center;margin:auto}button{padding:7px 11px}header,footer{gap:8px}footer{padding:12px 3vw}.icon{width:35px;height:35px}h1{font-size:20px}.row,.controls{gap:6px}}
+@media(max-width:730px){header{justify-content:center}header>.row{margin-right:auto}nav{width:100%;overflow:auto;justify-content:safe center}button{padding:7px 9px;font-size:13px}.controls{gap:4px}small{font-size:10px;letter-spacing:.6px}h1{font-size:19px}.icon{display:none}#meta,#reset{top:11px}#legend{top:48px}#tip{font-size:11px;bottom:10px}#scale{bottom:10px;font-size:11px}#info{bottom:45px}footer{justify-content:space-around;font-size:12px}label{gap:5px}footer a{font-size:12px}#meta{font-size:12px}.num{font-size:11px}header>.controls button{padding:6px}.download{display:none}}
+@media(max-width:390px){nav button{padding:6px}h1{font-size:17px}#tip{max-width:65vw}}
+@media(max-height:530px){header,footer{padding:5px 2vw}small,.icon,#tip,.download{display:none}h1{font-size:16px}#info{bottom:5px}#reset,#meta{top:6px}nav button{padding:5px 8px}}
+#stage{position:relative;min-width:0;height:100%;overflow:hidden}
+main.inspecting{display:grid;grid-template-columns:minmax(0,1fr) clamp(286px,24vw,368px);grid-template-rows:100%}
+#inside{border:1px solid #947449;color:#6c502c;background:#faf3e5}
+#inside[aria-pressed=true]{background:#845519;color:white}
+#reader{overflow:auto;padding:22px;background:#f8f9f6;z-index:1;border-left:1px solid #d1d7d3;display:flex;flex-direction:column;gap:16px}
+#sections{display:flex;flex-wrap:wrap;gap:4px}
+#reader button{font-size:13px;padding:7px 9px;border:1px solid #d4dbd3}
+#reader button[aria-pressed=true]{border-color:#214538}
+#reader h2{font-size:19px;line-height:1.35;margin:7px 0}
+#reader p{font-size:14px;line-height:1.65;color:#414d45}
+#reason{border-left:3px solid #bd935b;padding-left:11px}
+#reason b{font-size:13px;color:#795328}
+#basis{font-size:12px!important;color:#71512b!important}
+#transport{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#transport output{font-size:13px;margin-left:auto}
+#reader input{width:100%}
+#reader button:disabled{opacity:.45;cursor:default}
+#pin{position:absolute;inset:0 auto auto 0;background:#182f29ef;color:#fff;border-radius:5px;box-shadow:0 2px 6px #2223;cursor:ns-resize;user-select:none;touch-action:none;padding:5px 9px;font-size:12px;white-space:nowrap}
+#pin:after{content:'';position:absolute;bottom:-21px;left:50%;height:21px;border-left:1px solid #d59d52}
+#pin:before{content:'';position:absolute;bottom:-25px;left:calc(50% - 4px);width:7px;height:7px;border-radius:50%;background:#e6ad5d;border:1px solid white}
+#counter{color:#64726b;font:13px Consolas,monospace}
+#reader .rule{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#reader .rule span:last-child{font-size:12px;color:#895912}
+#reader a{color:#2a5644}
+body.inner #label,body.inner #assembly,body.inner .download,body.inner #tip{display:none}
+body.inner footer{padding:8px 3vw}
+body.inner #meta{font-size:12px}
+body.inner #scale{bottom:12px}
+#help-inner{color:#48574e;font-size:13px}
+@media(max-width:1200px){header{flex-wrap:wrap}#views{order:3;justify-content:center;margin:auto}header{padding:9px 3vw;gap:6px}header button{padding:7px 11px}}
+@media(max-width:960px){#reader{padding:14px;gap:12px}#reader button{padding:6px}#reader p{font-size:13px}#reader h2{font-size:17px}#legend{font-size:11px;gap:7px}}
+@media(max-width:760px){
+ main.inspecting{grid-template-columns:100%;grid-template-rows:minmax(0,1fr) min(300px,43%)}#reader{gap:8px;padding:11px 14px;border-left:none;border-top:1px solid #ccd2cc}
+ #reader #sections{flex-wrap:nowrap;overflow-x:auto;flex-shrink:0}
+ #reader .rule{order:3}#explain{order:4}#reason{order:5}#basis{order:6}
+ #reader h2{font-size:16px;margin:0 0 4px}#reader p{font-size:13px;line-height:1.52}
+ #help-inner{display:none}body.inner #views{display:none}body.inner footer{padding:4px}
+ body.inner header{justify-content:space-between}
+ #reader button{padding:5px 6px}#reader input{min-height:16px}
+}
+@media(max-width:430px){.controls{gap:3px}header .controls button{font-size:12px;padding:6px 5px}header small{font-size:9px;letter-spacing:0}header h1{font-size:16px}#inside{padding:6px 5px}#pin{font-size:10px}body.inner #meta{max-width:70%;top:9px}body.inner #scale{font-size:10px}#reader #sections button{font-size:12px}}
+@media(max-height:550px) and (min-width:620px){body.inner #views,body.inner footer{display:none}main.inspecting{grid-template-columns:minmax(0,1fr) 270px;grid-template-rows:100%}}
+</style></head>
+<body>
+<header>
+<div class="row"><svg class="icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="8" width="26" height="12" rx="2"/><path d="M5 11h5v6H5zM13 11h5v6h-5zM22 11h5m-5 3h5m-5 3h5"/></svg>
+<div><h1>YMTC PC411 <span>1 TB</span></h1><small>M.2 2280 · PCIe 4.0 ×4</small></div></div>
+<nav id="views" aria-label="观察位置"></nav>
+<div class="controls"><button id="inside" aria-pressed="false">内部剖视</button><button id="label" aria-pressed="false">铭牌</button><button id="evidence" aria-pressed="false">依据着色</button><button id="about">说明</button></div>
+</header>
+<main>
+<div id="stage">
+<canvas aria-label="PC411 三维模型，拖动旋转，滚轮缩放，点选部件"></canvas>
+<div id="message">正在载入几何与表面材质…</div>
+<div id="meta"></div><button id="reset">复位 ↺</button>
+<div id="legend" class="row" hidden><span class="chip"><i style="background:#168c80"></i>照片可见</span><span class="chip"><i style="background:#4d70c5"></i>标称接口</span><span class="chip"><i style="background:#b36b20"></i>结构推演</span></div>
+<div id="tip">拖动旋转 · 滚轮或双指缩放 · 点选看细节</div>
+<div id="scale"><span id="bar"></span><span id="length"></span></div>
+<div id="pin" title="上下拖动，展开或合拢" hidden></div><aside id="info" hidden><button id="close" aria-label="关闭">×</button><small></small><h2></h2><p></p></aside>
+</div>
+<aside id="reader" hidden aria-label="内部结构解说">
+<div id="sections"></div>
+<div class="rule"><span id="counter"></span><span>原理推演 · 分离距离放大</span></div>
+<div id="transport"><button id="prev">上一步</button><button id="autoplay">播放</button><button id="next">下一步</button><output id="depth"></output></div>
+<input type="range" id="cut" min="0" max="100" aria-label="内部展开进度">
+<div class="row"><button id="only" aria-pressed="false">单看本层</button><button id="whole">回到整板</button></div>
+<div id="explain" aria-live="polite"><h2 id="what"></h2><p id="how"></p></div>
+<div id="reason"><b>为什么这样设计</b><p id="why"></p></div>
+<p id="basis"></p>
+</aside>
+</main>
+<footer>
+<div class="row"><button id="sweep" aria-pressed="false">扫光</button><label>灯位<input id="light" type="range" step=".001" min="-180" max="180" value="0"></label></div>
+<span id="help-inner" hidden>上下拖动 ↕ 标记调节展开程度 · 点选结构查看用途</span><div class="row" id="assembly"><button id="explode">展开</button><label>装配<input id="spread" type="range" min="0" max="100" value="0"><output id="percent">0%</output></label></div>
+<div class="row download"><a href="pc411.blend">Blender</a> · <a href="pc411.glb" download>GLB</a> · <a href="pc411.step" download>STEP</a> · <a href="macro.png" target="_blank">光追微距 ↗</a></div>
+</footer>
+<dialog id="notes"><h2>长江存储 PC411-1TB-B</h2>
+<p>根据同一块实物的四张照片复原。官网标称 80 × 22 × 2.3 mm，模型以毫米建模。正面单面贴装，两枚 NAND 位于固定端，主控靠近金手指。型号按铭牌确认，唯一识别信息已替换。</p>
+<p>拖动灯位观察反光。黑色阻焊层覆盖下的微小起伏会改变高光，背面按照片提取的轮廓估算。贴片的端帽、弧面焊锡与焊盘分别建模。双击表面可移近检查，右键可平移。</p>
+<p>「依据着色」按外形来源区分。颜色、粗糙度、器件高度及焊球排布均为估计。走线起伏不代表已验证的电气连接。比例尺按视野中心平面计算。装配展开为观察示意。</p>
+<p>「内部剖视」在原板上展开推演几何。上下拖动 ↕ 标记调节分离程度，也可用滑块和分步按钮。分步时会暂时隐藏遮挡层，拉到 100% 可以看完整展开。主控的倒装方式、功能分区、NAND 的四片叠层、键合线、八层字线和 PCB 六层均为示例。俯视逻辑分区采用透视展示，塑封会淡出。局部放大时比例尺隐藏。GLB、STEP 和 Blender 下载保留外观装配，内部结构由本页实时生成。</p>
+<p><a href="https://www.ymtc.com/en/products/32.html?cat=37" target="_blank">PC411 规格</a> · <a href="https://www.ymtc.com/cn/technicalintroduction.html" target="_blank">Xtacking 原理</a> · <a href="https://amkor.com/packaging/laminate/fcbga/" target="_blank">倒装示例</a></p>
+<p><a href="README.md" target="_blank">测量记录</a> · <a href="parts.csv" download>零件表</a> · <a href="front.png" target="_blank">光追正面</a> · <a href="back.png" target="_blank">光追背面</a> · <a href="label.png" target="_blank">光追铭牌</a> · <a href="detail.png" target="_blank">焊锡特写</a></p>
+<form method="dialog"><button aria-pressed="true">返回模型</button></form></dialog>
+<script id="model" type="application/octet-stream">__MODEL__</script><script>/*__APP__*/</script>
+</body></html>

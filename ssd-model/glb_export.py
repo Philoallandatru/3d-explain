@@ -19,7 +19,8 @@ SSD_SCENES = (
 )
 
 
-def write_glb(path: Path, parts, materials, *, scenes=SSD_SCENES, tolerance=.045, angle=None):
+def write_glb(path: Path, parts, materials, *, scenes=SSD_SCENES, tolerance=.045, angle=None,
+              generator="Samsung 990 PRO 2TB study / CadQuery"):
     payload = bytearray()
     views, accessors, meshes, nodes = [], [], [], []
 
@@ -99,7 +100,7 @@ def write_glb(path: Path, parts, materials, *, scenes=SSD_SCENES, tolerance=.045
             **({"stack":part.stack} if part.stack else {}),
         }})
     header = {
-        "asset": {"version": "2.0", "generator": "Samsung 990 PRO 2TB study / CadQuery"},
+        "asset": {"version": "2.0", "generator": generator},
         "scene": 0, "scenes": [
             {"name": title, "nodes": [i for i, p in enumerate(parts) if p.view == key]}
             for key, title in scenes],

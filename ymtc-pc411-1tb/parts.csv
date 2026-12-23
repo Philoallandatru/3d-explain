@@ -1,0 +1,531 @@
+﻿id,label,scene,group,basis,xmin_mm,ymin_mm,zmin_mm,xmax_mm,ymax_mm,zmax_mm
+m2_core,板芯 · 端部双斜面,physical,board,standard,-0.0,0.0,0.02,80.0,22.0,0.78
+m2_mask_top,元件面黑色阻焊层,physical,board,photo,2.15,0.0,0.78,80.0,22.0,0.8
+m2_mount_top,元件面固定孔接地镀层,physical,edge,standard,77.25,8.25,0.78,80.0,13.75,0.8
+m2_mask_bottom,背面黑色阻焊层,physical,board,photo,2.65,0.0,0.0,80.0,22.0,0.02
+m2_mount_bottom,背面固定孔接地镀层,physical,edge,standard,76.0,8.0,0.0,80.0,14.0,0.02
+m2_pin_01,M.2 卡边触点 1 · GND,physical,edge,standard,0.5,1.575,0.78,2.0,1.925,0.8
+m2_pin_02,M.2 卡边触点 2 · 3.3 V,physical,edge,standard,0.5,1.825,0.0,2.5,2.175,0.02
+m2_pin_03,M.2 卡边触点 3 · GND,physical,edge,standard,0.5,2.075,0.78,2.0,2.425,0.8
+m2_pin_04,M.2 卡边触点 4 · 3.3 V,physical,edge,standard,0.5,2.325,0.0,2.5,2.675,0.02
+m2_pin_05,M.2 卡边触点 5 · PETn3,physical,edge,standard,0.5,2.575,0.78,2.0,2.925,0.8
+m2_pin_06,M.2 卡边触点 6,physical,edge,standard,0.5,2.825,0.0,2.5,3.175,0.02
+m2_pin_07,M.2 卡边触点 7 · PETp3,physical,edge,standard,0.5,3.075,0.78,2.0,3.425,0.8
+m2_pin_08,M.2 卡边触点 8,physical,edge,standard,0.5,3.325,0.0,2.5,3.675,0.02
+m2_pin_09,M.2 卡边触点 9 · GND,physical,edge,standard,0.5,3.575,0.78,2.0,3.925,0.8
+m2_pin_10,M.2 卡边触点 10,physical,edge,standard,0.5,3.825,0.0,2.5,4.175,0.02
+m2_pin_11,M.2 卡边触点 11 · PERn3,physical,edge,standard,0.5,4.075,0.78,2.0,4.425,0.8
+m2_pin_12,M.2 卡边触点 12 · 3.3 V,physical,edge,standard,0.5,4.325,0.0,2.5,4.675,0.02
+m2_pin_13,M.2 卡边触点 13 · PERp3,physical,edge,standard,0.5,4.575,0.78,2.0,4.925,0.8
+m2_pin_14,M.2 卡边触点 14 · 3.3 V,physical,edge,standard,0.5,4.825,0.0,2.5,5.175,0.02
+m2_pin_15,M.2 卡边触点 15 · GND,physical,edge,standard,0.5,5.075,0.78,2.0,5.425,0.8
+m2_pin_16,M.2 卡边触点 16 · 3.3 V,physical,edge,standard,0.5,5.325,0.0,2.5,5.675,0.02
+m2_pin_17,M.2 卡边触点 17 · PETn2,physical,edge,standard,0.5,5.575,0.78,2.0,5.925,0.8
+m2_pin_18,M.2 卡边触点 18 · 3.3 V,physical,edge,standard,0.5,5.825,0.0,2.5,6.175,0.02
+m2_pin_19,M.2 卡边触点 19 · PETp2,physical,edge,standard,0.5,6.075,0.78,2.0,6.425,0.8
+m2_pin_20,M.2 卡边触点 20,physical,edge,standard,0.5,6.325,0.0,2.5,6.675,0.02
+m2_pin_21,M.2 卡边触点 21 · GND,physical,edge,standard,0.5,6.575,0.78,2.0,6.925,0.8
+m2_pin_22,M.2 卡边触点 22,physical,edge,standard,0.5,6.825,0.0,2.5,7.175,0.02
+m2_pin_23,M.2 卡边触点 23 · PERn2,physical,edge,standard,0.5,7.075,0.78,2.0,7.425,0.8
+m2_pin_24,M.2 卡边触点 24,physical,edge,standard,0.5,7.325,0.0,2.5,7.675,0.02
+m2_pin_25,M.2 卡边触点 25 · PERp2,physical,edge,standard,0.5,7.575,0.78,2.0,7.925,0.8
+m2_pin_26,M.2 卡边触点 26,physical,edge,standard,0.5,7.825,0.0,2.5,8.175,0.02
+m2_pin_27,M.2 卡边触点 27 · GND,physical,edge,standard,0.5,8.075,0.78,2.0,8.425,0.8
+m2_pin_28,M.2 卡边触点 28,physical,edge,standard,0.5,8.325,0.0,2.5,8.675,0.02
+m2_pin_29,M.2 卡边触点 29 · PETn1,physical,edge,standard,0.5,8.575,0.78,2.0,8.925,0.8
+m2_pin_30,M.2 卡边触点 30,physical,edge,standard,0.5,8.825,0.0,2.5,9.175,0.02
+m2_pin_31,M.2 卡边触点 31 · PETp1,physical,edge,standard,0.5,9.075,0.78,2.0,9.425,0.8
+m2_pin_32,M.2 卡边触点 32,physical,edge,standard,0.5,9.325,0.0,2.5,9.675,0.02
+m2_pin_33,M.2 卡边触点 33 · GND,physical,edge,standard,0.5,9.575,0.78,2.0,9.925,0.8
+m2_pin_34,M.2 卡边触点 34,physical,edge,standard,0.5,9.825,0.0,2.5,10.175,0.02
+m2_pin_35,M.2 卡边触点 35 · PERn1,physical,edge,standard,0.5,10.075,0.78,2.0,10.425,0.8
+m2_pin_36,M.2 卡边触点 36,physical,edge,standard,0.5,10.325,0.0,2.5,10.675,0.02
+m2_pin_37,M.2 卡边触点 37 · PERp1,physical,edge,standard,0.5,10.575,0.78,2.0,10.925,0.8
+m2_pin_38,M.2 卡边触点 38,physical,edge,standard,0.5,10.825,0.0,2.5,11.175,0.02
+m2_pin_39,M.2 卡边触点 39 · GND,physical,edge,standard,0.5,11.075,0.78,2.0,11.425,0.8
+m2_pin_40,M.2 卡边触点 40,physical,edge,standard,0.5,11.325,0.0,2.5,11.675,0.02
+m2_pin_41,M.2 卡边触点 41 · PETn0,physical,edge,standard,0.5,11.575,0.78,2.0,11.925,0.8
+m2_pin_42,M.2 卡边触点 42,physical,edge,standard,0.5,11.825,0.0,2.5,12.175,0.02
+m2_pin_43,M.2 卡边触点 43 · PETp0,physical,edge,standard,0.5,12.075,0.78,2.0,12.425,0.8
+m2_pin_44,M.2 卡边触点 44,physical,edge,standard,0.5,12.325,0.0,2.5,12.675,0.02
+m2_pin_45,M.2 卡边触点 45 · GND,physical,edge,standard,0.5,12.575,0.78,2.0,12.925,0.8
+m2_pin_46,M.2 卡边触点 46,physical,edge,standard,0.5,12.825,0.0,2.5,13.175,0.02
+m2_pin_47,M.2 卡边触点 47 · PERn0,physical,edge,standard,0.5,13.075,0.78,2.0,13.425,0.8
+m2_pin_48,M.2 卡边触点 48,physical,edge,standard,0.5,13.325,0.0,2.5,13.675,0.02
+m2_pin_49,M.2 卡边触点 49 · PERp0,physical,edge,standard,0.5,13.575,0.78,2.0,13.925,0.8
+m2_pin_50,M.2 卡边触点 50 · PERST#,physical,edge,standard,0.5,13.825,0.0,2.5,14.175,0.02
+m2_pin_51,M.2 卡边触点 51 · GND,physical,edge,standard,0.5,14.075,0.78,2.0,14.425,0.8
+m2_pin_52,M.2 卡边触点 52 · CLKREQ#,physical,edge,standard,0.5,14.325,0.0,2.5,14.675,0.02
+m2_pin_53,M.2 卡边触点 53 · REFCLKn,physical,edge,standard,0.5,14.575,0.78,2.0,14.925,0.8
+m2_pin_54,M.2 卡边触点 54,physical,edge,standard,0.5,14.825,0.0,2.5,15.175,0.02
+m2_pin_55,M.2 卡边触点 55 · REFCLKp,physical,edge,standard,0.5,15.075,0.78,2.0,15.425,0.8
+m2_pin_56,M.2 卡边触点 56,physical,edge,standard,0.5,15.325,0.0,2.5,15.675,0.02
+m2_pin_57,M.2 卡边触点 57 · GND,physical,edge,standard,0.5,15.575,0.78,2.0,15.925,0.8
+m2_pin_58,M.2 卡边触点 58,physical,edge,standard,0.5,15.825,0.0,2.5,16.175,0.02
+m2_pin_67,M.2 卡边触点 67,physical,edge,standard,0.5,18.075,0.78,2.0,18.425,0.8
+m2_pin_68,M.2 卡边触点 68,physical,edge,standard,0.5,18.325,0.0,2.5,18.675,0.02
+m2_pin_69,M.2 卡边触点 69,physical,edge,standard,0.5,18.575,0.78,2.0,18.925,0.8
+m2_pin_70,M.2 卡边触点 70 · 3.3 V,physical,edge,standard,0.5,18.825,0.0,2.5,19.175,0.02
+m2_pin_71,M.2 卡边触点 71 · GND,physical,edge,standard,0.5,19.075,0.78,2.0,19.425,0.8
+m2_pin_72,M.2 卡边触点 72 · 3.3 V,physical,edge,standard,0.5,19.325,0.0,2.5,19.675,0.02
+m2_pin_73,M.2 卡边触点 73 · GND,physical,edge,standard,0.5,19.575,0.78,2.0,19.925,0.8
+m2_pin_74,M.2 卡边触点 74 · 3.3 V,physical,edge,standard,0.5,19.825,0.0,2.5,20.175,0.02
+m2_pin_75,M.2 卡边触点 75 · GND,physical,edge,standard,0.5,20.075,0.78,2.0,20.425,0.8
+pth_00,尾部小孔 · 孔壁,physical,board,photo,78.35,0.56,0.0,79.05,1.26,0.8
+pth_00_top,小孔焊环,physical,board,photo,78.21,0.42,0.8,79.19,1.4,0.816
+pth_00_back,小孔焊环,physical,board,photo,78.21,0.42,-0.016,79.19,1.4,0.0
+pth_01,尾部小孔 · 孔壁,physical,board,photo,78.35,1.83,0.0,79.05,2.53,0.8
+pth_01_top,小孔焊环,physical,board,photo,78.21,1.69,0.8,79.19,2.67,0.816
+pth_01_back,小孔焊环,physical,board,photo,78.21,1.69,-0.016,79.19,2.67,0.0
+pth_02,尾部小孔 · 孔壁,physical,board,photo,78.35,3.1,0.0,79.05,3.8,0.8
+pth_02_top,小孔焊环,physical,board,photo,78.21,2.96,0.8,79.19,3.94,0.816
+pth_02_back,小孔焊环,physical,board,photo,78.21,2.96,-0.016,79.19,3.94,0.0
+pth_03,尾部小孔 · 孔壁,physical,board,photo,78.35,4.37,0.0,79.05,5.07,0.8
+pth_03_top,小孔焊环,physical,board,photo,78.21,4.23,0.8,79.19,5.21,0.816
+pth_03_back,小孔焊环,physical,board,photo,78.21,4.23,-0.016,79.19,5.21,0.0
+pth_04,尾部小孔 · 孔壁,physical,board,photo,78.35,5.64,0.0,79.05,6.34,0.8
+pth_04_top,小孔焊环,physical,board,photo,78.21,5.5,0.8,79.19,6.48,0.816
+pth_04_back,小孔焊环,physical,board,photo,78.21,5.5,-0.016,79.19,6.48,0.0
+pth_05,尾部小孔 · 孔壁,physical,board,photo,78.35,6.91,0.0,79.05,7.61,0.8
+pth_05_top,小孔焊环,physical,board,photo,78.21,6.77,0.8,79.19,7.75,0.816
+pth_05_back,小孔焊环,physical,board,photo,78.21,6.77,-0.016,79.19,7.75,0.0
+pth_06,尾部小孔 · 孔壁,physical,board,photo,77.08,0.56,0.0,77.78,1.26,0.8
+pth_06_top,小孔焊环,physical,board,photo,76.94,0.42,0.8,77.92,1.4,0.816
+pth_06_back,小孔焊环,physical,board,photo,76.94,0.42,-0.016,77.92,1.4,0.0
+pth_07,尾部小孔 · 孔壁,physical,board,photo,77.08,1.83,0.0,77.78,2.53,0.8
+pth_07_top,小孔焊环,physical,board,photo,76.94,1.69,0.8,77.92,2.67,0.816
+pth_07_back,小孔焊环,physical,board,photo,76.94,1.69,-0.016,77.92,2.67,0.0
+pth_08,尾部小孔 · 孔壁,physical,board,photo,77.08,3.1,0.0,77.78,3.8,0.8
+pth_08_top,小孔焊环,physical,board,photo,76.94,2.96,0.8,77.92,3.94,0.816
+pth_08_back,小孔焊环,physical,board,photo,76.94,2.96,-0.016,77.92,3.94,0.0
+pth_09,尾部小孔 · 孔壁,physical,board,photo,77.08,4.37,0.0,77.78,5.07,0.8
+pth_09_top,小孔焊环,physical,board,photo,76.94,4.23,0.8,77.92,5.21,0.816
+pth_09_back,小孔焊环,physical,board,photo,76.94,4.23,-0.016,77.92,5.21,0.0
+pth_10,尾部小孔 · 孔壁,physical,board,photo,77.08,5.64,0.0,77.78,6.34,0.8
+pth_10_top,小孔焊环,physical,board,photo,76.94,5.5,0.8,77.92,6.48,0.816
+pth_10_back,小孔焊环,physical,board,photo,76.94,5.5,-0.016,77.92,6.48,0.0
+pth_11,尾部小孔 · 孔壁,physical,board,photo,77.08,6.91,0.0,77.78,7.61,0.8
+pth_11_top,小孔焊环,physical,board,photo,76.94,6.77,0.8,77.92,7.75,0.816
+pth_11_back,小孔焊环,physical,board,photo,76.93,6.76,-0.016,77.93,7.76,0.0
+pth_12,尾部小孔 · 孔壁,physical,board,photo,77.75,20.31,0.0,78.45,21.01,0.8
+pth_12_top,小孔焊环,physical,board,photo,77.61,20.17,0.8,78.59,21.15,0.816
+pth_12_back,小孔焊环,physical,board,photo,77.6,20.16,-0.016,78.6,21.16,0.0
+pth_13,尾部小孔 · 孔壁,physical,board,photo,76.48,20.31,0.0,77.18,21.01,0.8
+pth_13_top,小孔焊环,physical,board,photo,76.34,20.17,0.8,77.32,21.15,0.816
+pth_13_back,小孔焊环,physical,board,photo,76.34,20.17,-0.016,77.32,21.15,0.0
+test_0,圆形露金区,physical,board,photo,77.77,17.63,0.8,79.01,18.87,0.812
+test_1,圆形露金区,physical,board,photo,22.3,4.02,0.8,23.54,5.26,0.812
+flash_a,NAND A · 塑封,physical,flash_a,photo,59.94,2.02,1.19,72.0,20.08,2.18
+flash_a_sub,NAND A · 载板,physical,flash_a,estimated,59.91,1.99,1.05,72.03,20.11,1.19
+flash_a_balls,NAND A · 焊球示意,physical,balls,estimated,60.843,3.673,0.8,71.097,18.427,1.05
+flash_a_corner_-1_-1,角部弧形残胶外观,physical,board,estimated,71.0697,2.1,0.8,72.7,4.8,1.05
+flash_a_corner_-1_1,角部弧形残胶外观,physical,board,estimated,71.0697,17.3,0.8,72.7,20.0,1.05
+flash_a_corner_1_-1,角部弧形残胶外观,physical,board,estimated,59.24,2.1,0.8,60.8703,4.8,1.05
+flash_a_corner_1_1,角部弧形残胶外观,physical,board,estimated,59.24,17.3,0.8,60.8703,20.0,1.05
+flash_b,NAND B · 塑封,physical,flash_b,photo,42.63,2.02,1.19,54.69,20.08,2.18
+flash_b_sub,NAND B · 载板,physical,flash_b,estimated,42.6,1.99,1.05,54.72,20.11,1.19
+flash_b_balls,NAND B · 焊球示意,physical,balls,estimated,43.533,3.673,0.8,53.787,18.427,1.05
+flash_b_corner_-1_-1,角部弧形残胶外观,physical,board,estimated,53.7597,2.1,0.8,55.39,4.8,1.05
+flash_b_corner_-1_1,角部弧形残胶外观,physical,board,estimated,53.7597,17.3,0.8,55.39,20.0,1.05
+flash_b_corner_1_-1,角部弧形残胶外观,physical,board,estimated,41.93,2.1,0.8,43.5603,4.8,1.05
+flash_b_corner_1_1,角部弧形残胶外观,physical,board,estimated,41.93,17.3,0.8,43.5603,20.0,1.05
+controller,主控 · 塑封,physical,controller,photo,7.01,4.09,1.19,17.91,11.35,1.98
+controller_sub,主控 · 载板,physical,controller,estimated,6.98,4.06,1.05,17.94,11.38,1.19
+controller_balls,主控 · 焊球示意,physical,balls,estimated,7.5205,4.6855,0.8,17.3995,10.7545,1.05
+smd_000,两端贴片 · 本体,physical,smd,photo,73.873,2.966,0.8,74.567,3.674,1.378
+smd_000_end,金属端帽,physical,smd,estimated,73.86,2.72,0.854,74.58,3.92,1.454
+smd_000_fillet,弧面焊锡,physical,joints,estimated,73.8744,2.565,0.822,74.5656,4.075,1.149
+smd_000_land,焊盘,physical,joints,estimated,73.833,2.565,0.8,74.607,4.075,0.822
+smd_001,两端贴片 · 本体,physical,smd,photo,73.978,5.065,0.8,74.462,5.655,1.238
+smd_001_end,金属端帽,physical,smd,estimated,73.965,4.86,0.854,74.475,5.86,1.314
+smd_001_fillet,弧面焊锡,physical,joints,estimated,73.9752,4.713,0.822,74.4648,6.007,1.149
+smd_001_land,焊盘,physical,joints,estimated,73.938,4.713,0.8,74.502,6.007,0.822
+smd_002,两端贴片 · 本体,physical,smd,photo,73.873,6.996,0.8,74.567,7.704,1.378
+smd_002_end,金属端帽,physical,smd,estimated,73.86,6.75,0.854,74.58,7.95,1.454
+smd_002_fillet,弧面焊锡,physical,joints,estimated,73.8744,6.595,0.822,74.5656,8.105,1.149
+smd_002_land,焊盘,physical,joints,estimated,73.833,6.595,0.8,74.607,8.105,0.822
+smd_003,两端贴片 · 本体,physical,smd,photo,74.083,8.763,0.8,74.357,9.117,1.048
+smd_003_end,金属端帽,physical,smd,estimated,74.07,8.64,0.854,74.37,9.24,1.124
+smd_003_fillet,弧面焊锡,physical,joints,estimated,74.076,8.5518,0.822,74.364,9.3282,1.0322
+smd_003_land,焊盘,physical,joints,estimated,74.043,8.5518,0.8,74.397,9.3282,0.822
+smd_004,两端贴片 · 本体,physical,smd,photo,73.978,10.225,0.8,74.462,10.815,1.238
+smd_004_end,金属端帽,physical,smd,estimated,73.965,10.02,0.854,74.475,11.02,1.314
+smd_004_fillet,弧面焊锡,physical,joints,estimated,73.9752,9.873,0.822,74.4648,11.167,1.149
+smd_004_land,焊盘,physical,joints,estimated,73.938,9.873,0.8,74.502,11.167,0.822
+smd_005,两端贴片 · 本体,physical,smd,photo,74.083,11.803,0.8,74.357,12.157,1.048
+smd_005_end,金属端帽,physical,smd,estimated,74.07,11.68,0.854,74.37,12.28,1.124
+smd_005_fillet,弧面焊锡,physical,joints,estimated,74.076,11.5918,0.822,74.364,12.3682,1.0322
+smd_005_land,焊盘,physical,joints,estimated,74.043,11.5918,0.8,74.397,12.3682,0.822
+smd_006,两端贴片 · 本体,physical,smd,photo,74.108,13.0584,0.8,74.332,13.3416,0.988
+smd_006_end,金属端帽,physical,smd,estimated,74.095,12.96,0.854,74.345,13.44,1.064
+smd_006_fillet,弧面焊锡,physical,joints,estimated,74.1,12.8894,0.822,74.34,13.5106,0.9926
+smd_006_land,焊盘,physical,joints,estimated,74.068,12.8894,0.8,74.372,13.5106,0.822
+smd_007,两端贴片 · 本体,physical,smd,photo,73.873,14.486,0.8,74.567,15.194,1.378
+smd_007_end,金属端帽,physical,smd,estimated,73.86,14.24,0.854,74.58,15.44,1.454
+smd_007_fillet,弧面焊锡,physical,joints,estimated,73.8744,14.085,0.822,74.5656,15.595,1.149
+smd_007_land,焊盘,physical,joints,estimated,73.833,14.085,0.8,74.607,15.595,0.822
+smd_008,两端贴片 · 本体,physical,smd,photo,74.083,16.133,0.8,74.357,16.487,1.048
+smd_008_end,金属端帽,physical,smd,estimated,74.07,16.01,0.854,74.37,16.61,1.124
+smd_008_fillet,弧面焊锡,physical,joints,estimated,74.076,15.9218,0.822,74.364,16.6982,1.0322
+smd_008_land,焊盘,physical,joints,estimated,74.043,15.9218,0.8,74.397,16.6982,0.822
+smd_009,两端贴片 · 本体,physical,smd,photo,73.873,18.086,0.8,74.567,18.794,1.378
+smd_009_end,金属端帽,physical,smd,estimated,73.86,17.84,0.854,74.58,19.04,1.454
+smd_009_fillet,弧面焊锡,physical,joints,estimated,73.8744,17.685,0.822,74.5656,19.195,1.149
+smd_009_land,焊盘,physical,joints,estimated,73.833,17.685,0.8,74.607,19.195,0.822
+smd_010,两端贴片 · 本体,physical,smd,photo,74.108,19.7284,0.8,74.332,20.0116,0.988
+smd_010_end,金属端帽,physical,smd,estimated,74.095,19.63,0.854,74.345,20.11,1.064
+smd_010_fillet,弧面焊锡,physical,joints,estimated,74.1,19.5594,0.822,74.34,20.1806,0.9926
+smd_010_land,焊盘,physical,joints,estimated,74.068,19.5594,0.8,74.372,20.1806,0.822
+smd_011,两端贴片 · 本体,physical,smd,photo,56.553,2.986,0.8,57.247,3.694,1.378
+smd_011_end,金属端帽,physical,smd,estimated,56.54,2.74,0.854,57.26,3.94,1.454
+smd_011_fillet,弧面焊锡,physical,joints,estimated,56.5544,2.585,0.822,57.2456,4.095,1.149
+smd_011_land,焊盘,physical,joints,estimated,56.513,2.585,0.8,57.287,4.095,0.822
+smd_012,两端贴片 · 本体,physical,smd,photo,56.553,5.306,0.8,57.247,6.014,1.378
+smd_012_end,金属端帽,physical,smd,estimated,56.54,5.06,0.854,57.26,6.26,1.454
+smd_012_fillet,弧面焊锡,physical,joints,estimated,56.5544,4.905,0.822,57.2456,6.415,1.149
+smd_012_land,焊盘,physical,joints,estimated,56.513,4.905,0.8,57.287,6.415,0.822
+smd_013,两端贴片 · 本体,physical,smd,photo,56.763,6.853,0.8,57.037,7.207,1.048
+smd_013_end,金属端帽,physical,smd,estimated,56.75,6.73,0.854,57.05,7.33,1.124
+smd_013_fillet,弧面焊锡,physical,joints,estimated,56.756,6.6418,0.822,57.044,7.4182,1.0322
+smd_013_land,焊盘,physical,joints,estimated,56.723,6.6418,0.8,57.077,7.4182,0.822
+smd_014,两端贴片 · 本体,physical,smd,photo,56.553,8.156,0.8,57.247,8.864,1.378
+smd_014_end,金属端帽,physical,smd,estimated,56.54,7.91,0.854,57.26,9.11,1.454
+smd_014_fillet,弧面焊锡,physical,joints,estimated,56.5544,7.755,0.822,57.2456,9.265,1.149
+smd_014_land,焊盘,physical,joints,estimated,56.513,7.755,0.8,57.287,9.265,0.822
+smd_015,两端贴片 · 本体,physical,smd,photo,56.553,12.216,0.8,57.247,12.924,1.378
+smd_015_end,金属端帽,physical,smd,estimated,56.54,11.97,0.854,57.26,13.17,1.454
+smd_015_fillet,弧面焊锡,physical,joints,estimated,56.5544,11.815,0.822,57.2456,13.325,1.149
+smd_015_land,焊盘,physical,joints,estimated,56.513,11.815,0.8,57.287,13.325,0.822
+smd_016,两端贴片 · 本体,physical,smd,photo,56.763,14.143,0.8,57.037,14.497,1.048
+smd_016_end,金属端帽,physical,smd,estimated,56.75,14.02,0.854,57.05,14.62,1.124
+smd_016_fillet,弧面焊锡,physical,joints,estimated,56.756,13.9318,0.822,57.044,14.7082,1.0322
+smd_016_land,焊盘,physical,joints,estimated,56.723,13.9318,0.8,57.077,14.7082,0.822
+smd_017,两端贴片 · 本体,physical,smd,photo,56.553,15.426,0.8,57.247,16.134,1.378
+smd_017_end,金属端帽,physical,smd,estimated,56.54,15.18,0.854,57.26,16.38,1.454
+smd_017_fillet,弧面焊锡,physical,joints,estimated,56.5544,15.025,0.822,57.2456,16.535,1.149
+smd_017_land,焊盘,physical,joints,estimated,56.513,15.025,0.8,57.287,16.535,0.822
+smd_018,两端贴片 · 本体,physical,smd,photo,56.553,17.206,0.8,57.247,17.914,1.378
+smd_018_end,金属端帽,physical,smd,estimated,56.54,16.96,0.854,57.26,18.16,1.454
+smd_018_fillet,弧面焊锡,physical,joints,estimated,56.5544,16.805,0.822,57.2456,18.315,1.149
+smd_018_land,焊盘,physical,joints,estimated,56.513,16.805,0.8,57.287,18.315,0.822
+smd_019,两端贴片 · 本体,physical,smd,photo,56.763,18.973,0.8,57.037,19.327,1.048
+smd_019_end,金属端帽,physical,smd,estimated,56.75,18.85,0.854,57.05,19.45,1.124
+smd_019_fillet,弧面焊锡,physical,joints,estimated,56.756,18.7618,0.822,57.044,19.5382,1.0322
+smd_019_land,焊盘,physical,joints,estimated,56.723,18.7618,0.8,57.077,19.5382,0.822
+smd_020,两端贴片 · 本体,physical,smd,photo,17.593,2.093,0.8,17.947,2.367,1.008
+smd_020_end,金属端帽,physical,smd,estimated,17.47,2.08,0.854,18.07,2.38,1.084
+smd_020_fillet,弧面焊锡,physical,joints,estimated,17.3818,2.086,0.822,18.1582,2.374,1.0058
+smd_020_land,焊盘,physical,joints,estimated,17.3818,2.053,0.8,18.1582,2.407,0.822
+smd_021,两端贴片 · 本体,physical,smd,photo,17.393,2.843,0.8,17.747,3.117,1.048
+smd_021_end,金属端帽,physical,smd,estimated,17.27,2.83,0.854,17.87,3.13,1.124
+smd_021_fillet,弧面焊锡,physical,joints,estimated,17.1818,2.836,0.822,17.9582,3.124,1.0322
+smd_021_land,焊盘,physical,joints,estimated,17.1818,2.803,0.8,17.9582,3.157,0.822
+smd_022,两端贴片 · 本体,physical,smd,photo,16.323,2.143,0.8,16.677,2.417,1.008
+smd_022_end,金属端帽,physical,smd,estimated,16.2,2.13,0.854,16.8,2.43,1.084
+smd_022_fillet,弧面焊锡,physical,joints,estimated,16.1118,2.136,0.822,16.8882,2.424,1.0058
+smd_022_land,焊盘,physical,joints,estimated,16.1118,2.103,0.8,16.8882,2.457,0.822
+smd_023,两端贴片 · 本体,physical,smd,photo,14.533,1.986,0.8,15.227,2.694,1.378
+smd_023_end,金属端帽,physical,smd,estimated,14.52,1.74,0.854,15.24,2.94,1.454
+smd_023_fillet,弧面焊锡,physical,joints,estimated,14.5344,1.585,0.822,15.2256,3.095,1.149
+smd_023_land,焊盘,physical,joints,estimated,14.493,1.585,0.8,15.267,3.095,0.822
+smd_024,两端贴片 · 本体,physical,smd,photo,13.768,2.214,0.8,14.152,2.686,1.148
+smd_024_end,金属端帽,physical,smd,estimated,13.755,2.05,0.854,14.165,2.85,1.224
+smd_024_fillet,弧面焊锡,physical,joints,estimated,13.7632,1.9324,0.822,14.1568,2.9676,1.0982
+smd_024_land,焊盘,physical,joints,estimated,13.728,1.9324,0.8,14.192,2.9676,0.822
+smd_025,两端贴片 · 本体,physical,smd,photo,12.714,2.808,0.8,13.186,3.192,1.148
+smd_025_end,金属端帽,physical,smd,estimated,12.55,2.795,0.854,13.35,3.205,1.224
+smd_025_fillet,弧面焊锡,physical,joints,estimated,12.4324,2.8032,0.822,13.4676,3.1968,1.0982
+smd_025_land,焊盘,physical,joints,estimated,12.4324,2.768,0.8,13.4676,3.232,0.822
+smd_026,两端贴片 · 本体,physical,smd,photo,10.705,2.758,0.8,11.295,3.242,1.238
+smd_026_end,金属端帽,physical,smd,estimated,10.5,2.745,0.854,11.5,3.255,1.314
+smd_026_fillet,弧面焊锡,physical,joints,estimated,10.353,2.7552,0.822,11.647,3.2448,1.149
+smd_026_land,焊盘,physical,joints,estimated,10.353,2.718,0.8,11.647,3.282,0.822
+smd_027,两端贴片 · 本体,physical,smd,photo,4.905,1.338,0.8,5.495,1.822,1.008
+smd_027_end,金属端帽,physical,smd,estimated,4.7,1.325,0.854,5.7,1.835,1.084
+smd_027_fillet,弧面焊锡,physical,joints,estimated,4.553,1.3352,0.822,5.847,1.8248,1.0058
+smd_027_land,焊盘,physical,joints,estimated,4.553,1.298,0.8,5.847,1.862,0.822
+smd_028,两端贴片 · 本体,physical,smd,photo,18.434,6.848,0.8,18.906,7.232,1.008
+smd_028_end,金属端帽,physical,smd,estimated,18.27,6.835,0.854,19.07,7.245,1.084
+smd_028_fillet,弧面焊锡,physical,joints,estimated,18.1524,6.8432,0.822,19.1876,7.2368,1.0058
+smd_028_land,焊盘,physical,joints,estimated,18.1524,6.808,0.8,19.1876,7.272,0.822
+smd_029,两端贴片 · 本体,physical,smd,photo,18.463,8.543,0.8,18.817,8.817,1.008
+smd_029_end,金属端帽,physical,smd,estimated,18.34,8.53,0.854,18.94,8.83,1.084
+smd_029_fillet,弧面焊锡,physical,joints,estimated,18.2518,8.536,0.822,19.0282,8.824,1.0058
+smd_029_land,焊盘,physical,joints,estimated,18.2518,8.503,0.8,19.0282,8.857,0.822
+smd_030,两端贴片 · 本体,physical,smd,photo,18.423,9.613,0.8,18.777,9.887,1.008
+smd_030_end,金属端帽,physical,smd,estimated,18.3,9.6,0.854,18.9,9.9,1.084
+smd_030_fillet,弧面焊锡,physical,joints,estimated,18.2118,9.606,0.822,18.9882,9.894,1.0058
+smd_030_land,焊盘,physical,joints,estimated,18.2118,9.573,0.8,18.9882,9.927,0.822
+smd_031,两端贴片 · 本体,physical,smd,photo,17.918,12.145,0.8,18.402,12.735,1.238
+smd_031_end,金属端帽,physical,smd,estimated,17.905,11.94,0.854,18.415,12.94,1.314
+smd_031_fillet,弧面焊锡,physical,joints,estimated,17.9152,11.793,0.822,18.4048,13.087,1.149
+smd_031_land,焊盘,physical,joints,estimated,17.878,11.793,0.8,18.442,13.087,0.822
+smd_032,两端贴片 · 本体,physical,smd,photo,13.953,12.319,0.8,14.847,13.381,1.588
+smd_032_end,金属端帽,physical,smd,estimated,13.94,11.95,0.854,14.86,13.75,1.664
+smd_032_fillet,弧面焊锡,physical,joints,estimated,13.9584,11.795,0.822,14.8416,13.905,1.149
+smd_032_land,焊盘,physical,joints,estimated,13.913,11.795,0.8,14.887,13.905,0.822
+smd_033,两端贴片 · 本体,physical,smd,photo,12.823,12.323,0.8,13.177,12.597,1.048
+smd_033_end,金属端帽,physical,smd,estimated,12.7,12.31,0.854,13.3,12.61,1.124
+smd_033_fillet,弧面焊锡,physical,joints,estimated,12.6118,12.316,0.822,13.3882,12.604,1.0322
+smd_033_land,焊盘,physical,joints,estimated,12.6118,12.283,0.8,13.3882,12.637,0.822
+smd_034,两端贴片 · 本体,physical,smd,photo,12.823,13.103,0.8,13.177,13.377,1.048
+smd_034_end,金属端帽,physical,smd,estimated,12.7,13.09,0.854,13.3,13.39,1.124
+smd_034_fillet,弧面焊锡,physical,joints,estimated,12.6118,13.096,0.822,13.3882,13.384,1.0322
+smd_034_land,焊盘,physical,joints,estimated,12.6118,13.063,0.8,13.3882,13.417,0.822
+smd_035,两端贴片 · 本体,physical,smd,photo,11.423,12.423,0.8,11.777,12.697,1.048
+smd_035_end,金属端帽,physical,smd,estimated,11.3,12.41,0.854,11.9,12.71,1.124
+smd_035_fillet,弧面焊锡,physical,joints,estimated,11.2118,12.416,0.822,11.9882,12.704,1.0322
+smd_035_land,焊盘,physical,joints,estimated,11.2118,12.383,0.8,11.9882,12.737,0.822
+smd_036,两端贴片 · 本体,physical,smd,photo,11.423,13.143,0.8,11.777,13.417,1.048
+smd_036_end,金属端帽,physical,smd,estimated,11.3,13.13,0.854,11.9,13.43,1.124
+smd_036_fillet,弧面焊锡,physical,joints,estimated,11.2118,13.136,0.822,11.9882,13.424,1.0322
+smd_036_land,焊盘,physical,joints,estimated,11.2118,13.103,0.8,11.9882,13.457,0.822
+smd_037,两端贴片 · 本体,physical,smd,photo,11.423,13.983,0.8,11.777,14.257,1.048
+smd_037_end,金属端帽,physical,smd,estimated,11.3,13.97,0.854,11.9,14.27,1.124
+smd_037_fillet,弧面焊锡,physical,joints,estimated,11.2118,13.976,0.822,11.9882,14.264,1.0322
+smd_037_land,焊盘,physical,joints,estimated,11.2118,13.943,0.8,11.9882,14.297,0.822
+smd_038,两端贴片 · 本体,physical,smd,photo,9.393,13.303,0.8,9.667,13.657,1.048
+smd_038_end,金属端帽,physical,smd,estimated,9.38,13.18,0.854,9.68,13.78,1.124
+smd_038_fillet,弧面焊锡,physical,joints,estimated,9.386,13.0918,0.822,9.674,13.8682,1.0322
+smd_038_land,焊盘,physical,joints,estimated,9.353,13.0918,0.8,9.707,13.8682,0.822
+smd_039,两端贴片 · 本体,physical,smd,photo,14.983,14.216,0.8,15.677,14.924,1.378
+smd_039_end,金属端帽,physical,smd,estimated,14.97,13.97,0.854,15.69,15.17,1.454
+smd_039_fillet,弧面焊锡,physical,joints,estimated,14.9844,13.815,0.822,15.6756,15.325,1.149
+smd_039_land,焊盘,physical,joints,estimated,14.943,13.815,0.8,15.717,15.325,0.822
+smd_040,两端贴片 · 本体,physical,smd,photo,13.043,14.173,0.8,13.397,14.447,1.008
+smd_040_end,金属端帽,physical,smd,estimated,12.92,14.16,0.854,13.52,14.46,1.084
+smd_040_fillet,弧面焊锡,physical,joints,estimated,12.8318,14.166,0.822,13.6082,14.454,1.0058
+smd_040_land,焊盘,physical,joints,estimated,12.8318,14.133,0.8,13.6082,14.487,0.822
+smd_041,两端贴片 · 本体,physical,smd,photo,11.355,14.838,0.8,11.945,15.322,1.238
+smd_041_end,金属端帽,physical,smd,estimated,11.15,14.825,0.854,12.15,15.335,1.314
+smd_041_fillet,弧面焊锡,physical,joints,estimated,11.003,14.8352,0.822,12.297,15.3248,1.149
+smd_041_land,焊盘,physical,joints,estimated,11.003,14.798,0.8,12.297,15.362,0.822
+smd_042,两端贴片 · 本体,physical,smd,photo,11.296,15.723,0.8,12.004,16.417,1.378
+smd_042_end,金属端帽,physical,smd,estimated,11.05,15.71,0.854,12.25,16.43,1.454
+smd_042_fillet,弧面焊锡,physical,joints,estimated,10.895,15.7244,0.822,12.405,16.4156,1.149
+smd_042_land,焊盘,physical,joints,estimated,10.895,15.683,0.8,12.405,16.457,0.822
+smd_043,两端贴片 · 本体,physical,smd,photo,11.618,17.085,0.8,12.102,17.675,1.238
+smd_043_end,金属端帽,physical,smd,estimated,11.605,16.88,0.854,12.115,17.88,1.314
+smd_043_fillet,弧面焊锡,physical,joints,estimated,11.6152,16.733,0.822,12.1048,18.027,1.149
+smd_043_land,焊盘,physical,joints,estimated,11.578,16.733,0.8,12.142,18.027,0.822
+smd_044,两端贴片 · 本体,physical,smd,photo,11.503,18.486,0.8,12.197,19.194,1.378
+smd_044_end,金属端帽,physical,smd,estimated,11.49,18.24,0.854,12.21,19.44,1.454
+smd_044_fillet,弧面焊锡,physical,joints,estimated,11.5044,18.085,0.822,12.1956,19.595,1.149
+smd_044_land,焊盘,physical,joints,estimated,11.463,18.085,0.8,12.237,19.595,0.822
+smd_045,两端贴片 · 本体,physical,smd,photo,11.815,20.098,0.8,12.405,20.582,1.238
+smd_045_end,金属端帽,physical,smd,estimated,11.61,20.085,0.854,12.61,20.595,1.314
+smd_045_fillet,弧面焊锡,physical,joints,estimated,11.463,20.0952,0.822,12.757,20.5848,1.149
+smd_045_land,焊盘,physical,joints,estimated,11.463,20.058,0.8,12.757,20.622,0.822
+smd_046,两端贴片 · 本体,physical,smd,photo,13.206,20.483,0.8,13.914,21.177,1.378
+smd_046_end,金属端帽,physical,smd,estimated,12.96,20.47,0.854,14.16,21.19,1.454
+smd_046_fillet,弧面焊锡,physical,joints,estimated,12.805,20.4844,0.822,14.315,21.1756,1.149
+smd_046_land,焊盘,physical,joints,estimated,12.805,20.443,0.8,14.315,21.217,0.822
+smd_047,两端贴片 · 本体,physical,smd,photo,13.198,18.803,0.8,14.142,19.597,1.508
+smd_047_end,金属端帽,physical,smd,estimated,12.87,18.79,0.854,14.47,19.61,1.584
+smd_047_fillet,弧面焊锡,physical,joints,estimated,12.715,18.8064,0.822,14.625,19.5936,1.149
+smd_047_land,焊盘,physical,joints,estimated,12.715,18.763,0.8,14.625,19.637,0.822
+smd_048,两端贴片 · 本体,physical,smd,photo,15.616,20.053,0.8,16.324,20.747,1.378
+smd_048_end,金属端帽,physical,smd,estimated,15.37,20.04,0.854,16.57,20.76,1.454
+smd_048_fillet,弧面焊锡,physical,joints,estimated,15.215,20.0544,0.822,16.725,20.7456,1.149
+smd_048_land,焊盘,physical,joints,estimated,15.215,20.013,0.8,16.725,20.787,0.822
+smd_049,两端贴片 · 本体,physical,smd,photo,18.963,15.506,0.8,19.657,16.214,1.378
+smd_049_end,金属端帽,physical,smd,estimated,18.95,15.26,0.854,19.67,16.46,1.454
+smd_049_fillet,弧面焊锡,physical,joints,estimated,18.9644,15.105,0.822,19.6556,16.615,1.149
+smd_049_land,焊盘,physical,joints,estimated,18.923,15.105,0.8,19.697,16.615,0.822
+smd_050,两端贴片 · 本体,physical,smd,photo,17.778,14.1184,0.8,18.002,14.4016,0.988
+smd_050_end,金属端帽,physical,smd,estimated,17.765,14.02,0.854,18.015,14.5,1.064
+smd_050_fillet,弧面焊锡,physical,joints,estimated,17.77,13.9494,0.822,18.01,14.5706,0.9926
+smd_050_land,焊盘,physical,joints,estimated,17.738,13.9494,0.8,18.042,14.5706,0.822
+smd_051,两端贴片 · 本体,physical,smd,photo,17.253,14.673,0.8,17.527,15.027,1.048
+smd_051_end,金属端帽,physical,smd,estimated,17.24,14.55,0.854,17.54,15.15,1.124
+smd_051_fillet,弧面焊锡,physical,joints,estimated,17.246,14.4618,0.822,17.534,15.2382,1.0322
+smd_051_land,焊盘,physical,joints,estimated,17.213,14.4618,0.8,17.567,15.2382,0.822
+smd_052,两端贴片 · 本体,physical,smd,photo,16.653,14.673,0.8,16.927,15.027,1.048
+smd_052_end,金属端帽,physical,smd,estimated,16.64,14.55,0.854,16.94,15.15,1.124
+smd_052_fillet,弧面焊锡,physical,joints,estimated,16.646,14.4618,0.822,16.934,15.2382,1.0322
+smd_052_land,焊盘,physical,joints,estimated,16.613,14.4618,0.8,16.967,15.2382,0.822
+smd_053,两端贴片 · 本体,physical,smd,photo,16.033,14.673,0.8,16.307,15.027,1.048
+smd_053_end,金属端帽,physical,smd,estimated,16.02,14.55,0.854,16.32,15.15,1.124
+smd_053_fillet,弧面焊锡,physical,joints,estimated,16.026,14.4618,0.822,16.314,15.2382,1.0322
+smd_053_land,焊盘,physical,joints,estimated,15.993,14.4618,0.8,16.347,15.2382,0.822
+smd_054,两端贴片 · 本体,physical,smd,photo,13.735,15.548,0.8,14.325,16.032,1.238
+smd_054_end,金属端帽,physical,smd,estimated,13.53,15.535,0.854,14.53,16.045,1.314
+smd_054_fillet,弧面焊锡,physical,joints,estimated,13.383,15.5452,0.822,14.677,16.0348,1.149
+smd_054_land,焊盘,physical,joints,estimated,13.383,15.508,0.8,14.677,16.072,0.822
+smd_055,两端贴片 · 本体,physical,smd,photo,18.498,14.075,0.8,18.982,14.665,1.238
+smd_055_end,金属端帽,physical,smd,estimated,18.485,13.87,0.854,18.995,14.87,1.314
+smd_055_fillet,弧面焊锡,physical,joints,estimated,18.4952,13.723,0.822,18.9848,15.017,1.149
+smd_055_land,焊盘,physical,joints,estimated,18.458,13.723,0.8,19.022,15.017,0.822
+smd_056,两端贴片 · 本体,physical,smd,photo,19.498,14.075,0.8,19.982,14.665,1.238
+smd_056_end,金属端帽,physical,smd,estimated,19.485,13.87,0.854,19.995,14.87,1.314
+smd_056_fillet,弧面焊锡,physical,joints,estimated,19.4952,13.723,0.822,19.9848,15.017,1.149
+smd_056_land,焊盘,physical,joints,estimated,19.458,13.723,0.8,20.022,15.017,0.822
+smd_057,两端贴片 · 本体,physical,smd,photo,19.808,11.9484,0.8,20.032,12.2316,0.988
+smd_057_end,金属端帽,physical,smd,estimated,19.795,11.85,0.854,20.045,12.33,1.064
+smd_057_fillet,弧面焊锡,physical,joints,estimated,19.8,11.7794,0.822,20.04,12.4006,0.9926
+smd_057_land,焊盘,physical,joints,estimated,19.768,11.7794,0.8,20.072,12.4006,0.822
+smd_058,两端贴片 · 本体,physical,smd,photo,19.238,11.9484,0.8,19.462,12.2316,0.988
+smd_058_end,金属端帽,physical,smd,estimated,19.225,11.85,0.854,19.475,12.33,1.064
+smd_058_fillet,弧面焊锡,physical,joints,estimated,19.23,11.7794,0.822,19.47,12.4006,0.9926
+smd_058_land,焊盘,physical,joints,estimated,19.198,11.7794,0.8,19.502,12.4006,0.822
+smd_059,两端贴片 · 本体,physical,smd,photo,19.619,17.063,0.8,20.681,17.957,1.588
+smd_059_end,金属端帽,physical,smd,estimated,19.25,17.05,0.854,21.05,17.97,1.664
+smd_059_fillet,弧面焊锡,physical,joints,estimated,19.095,17.0684,0.822,21.205,17.9516,1.149
+smd_059_land,焊盘,physical,joints,estimated,19.095,17.023,0.8,21.205,17.997,0.822
+smd_060,两端贴片 · 本体,physical,smd,photo,20.328,18.885,0.8,20.812,19.475,1.238
+smd_060_end,金属端帽,physical,smd,estimated,20.315,18.68,0.854,20.825,19.68,1.314
+smd_060_fillet,弧面焊锡,physical,joints,estimated,20.3252,18.533,0.822,20.8148,19.827,1.149
+smd_060_land,焊盘,physical,joints,estimated,20.288,18.533,0.8,20.852,19.827,0.822
+smd_061,两端贴片 · 本体,physical,smd,photo,19.4484,18.548,0.8,19.7316,18.772,1.008
+smd_061_end,金属端帽,physical,smd,estimated,19.35,18.535,0.854,19.83,18.785,1.084
+smd_061_fillet,弧面焊锡,physical,joints,estimated,19.2794,18.54,0.822,19.9006,18.78,1.0058
+smd_061_land,焊盘,physical,joints,estimated,19.2794,18.508,0.8,19.9006,18.812,0.822
+smd_062,两端贴片 · 本体,physical,smd,photo,19.3684,19.368,0.8,19.6516,19.592,1.008
+smd_062_end,金属端帽,physical,smd,estimated,19.27,19.355,0.854,19.75,19.605,1.084
+smd_062_fillet,弧面焊锡,physical,joints,estimated,19.1994,19.36,0.822,19.8206,19.6,1.0058
+smd_062_land,焊盘,physical,joints,estimated,19.1994,19.328,0.8,19.8206,19.632,0.822
+smd_063,两端贴片 · 本体,physical,smd,photo,18.693,18.953,0.8,18.967,19.307,1.048
+smd_063_end,金属端帽,physical,smd,estimated,18.68,18.83,0.854,18.98,19.43,1.124
+smd_063_fillet,弧面焊锡,physical,joints,estimated,18.686,18.7418,0.822,18.974,19.5182,1.0322
+smd_063_land,焊盘,physical,joints,estimated,18.653,18.7418,0.8,19.007,19.5182,0.822
+smd_064,两端贴片 · 本体,physical,smd,photo,17.884,20.478,0.8,18.356,20.862,1.148
+smd_064_end,金属端帽,physical,smd,estimated,17.72,20.465,0.854,18.52,20.875,1.224
+smd_064_fillet,弧面焊锡,physical,joints,estimated,17.6024,20.4732,0.822,18.6376,20.8668,1.0982
+smd_064_land,焊盘,physical,joints,estimated,17.6024,20.438,0.8,18.6376,20.902,0.822
+smd_065,两端贴片 · 本体,physical,smd,photo,9.103,14.873,0.8,9.457,15.147,1.048
+smd_065_end,金属端帽,physical,smd,estimated,8.98,14.86,0.854,9.58,15.16,1.124
+smd_065_fillet,弧面焊锡,physical,joints,estimated,8.8918,14.866,0.822,9.6682,15.154,1.0322
+smd_065_land,焊盘,physical,joints,estimated,8.8918,14.833,0.8,9.6682,15.187,0.822
+smd_066,两端贴片 · 本体,physical,smd,photo,9.103,15.653,0.8,9.457,15.927,1.048
+smd_066_end,金属端帽,physical,smd,estimated,8.98,15.64,0.854,9.58,15.94,1.124
+smd_066_fillet,弧面焊锡,physical,joints,estimated,8.8918,15.646,0.822,9.6682,15.934,1.0322
+smd_066_land,焊盘,physical,joints,estimated,8.8918,15.613,0.8,9.6682,15.967,0.822
+smd_067,两端贴片 · 本体,physical,smd,photo,9.103,16.433,0.8,9.457,16.707,1.048
+smd_067_end,金属端帽,physical,smd,estimated,8.98,16.42,0.854,9.58,16.72,1.124
+smd_067_fillet,弧面焊锡,physical,joints,estimated,8.8918,16.426,0.822,9.6682,16.714,1.0322
+smd_067_land,焊盘,physical,joints,estimated,8.8918,16.393,0.8,9.6682,16.747,0.822
+smd_068,两端贴片 · 本体,physical,smd,photo,5.673,15.143,0.8,5.947,15.497,1.048
+smd_068_end,金属端帽,physical,smd,estimated,5.66,15.02,0.854,5.96,15.62,1.124
+smd_068_fillet,弧面焊锡,physical,joints,estimated,5.666,14.9318,0.822,5.954,15.7082,1.0322
+smd_068_land,焊盘,physical,joints,estimated,5.633,14.9318,0.8,5.987,15.7082,0.822
+smd_069,两端贴片 · 本体,physical,smd,photo,4.923,15.123,0.8,5.197,15.477,1.048
+smd_069_end,金属端帽,physical,smd,estimated,4.91,15.0,0.854,5.21,15.6,1.124
+smd_069_fillet,弧面焊锡,physical,joints,estimated,4.916,14.9118,0.822,5.204,15.6882,1.0322
+smd_069_land,焊盘,physical,joints,estimated,4.883,14.9118,0.8,5.237,15.6882,0.822
+smd_070,两端贴片 · 本体,physical,smd,photo,6.693,17.003,0.8,7.047,17.277,1.008
+smd_070_end,金属端帽,physical,smd,estimated,6.57,16.99,0.854,7.17,17.29,1.084
+smd_070_fillet,弧面焊锡,physical,joints,estimated,6.4818,16.996,0.822,7.2582,17.284,1.0058
+smd_070_land,焊盘,physical,joints,estimated,6.4818,16.963,0.8,7.2582,17.317,0.822
+smd_071,两端贴片 · 本体,physical,smd,photo,5.923,17.983,0.8,6.197,18.337,1.048
+smd_071_end,金属端帽,physical,smd,estimated,5.91,17.86,0.854,6.21,18.46,1.124
+smd_071_fillet,弧面焊锡,physical,joints,estimated,5.916,17.7718,0.822,6.204,18.5482,1.0322
+smd_071_land,焊盘,physical,joints,estimated,5.883,17.7718,0.8,6.237,18.5482,0.822
+smd_072,两端贴片 · 本体,physical,smd,photo,4.898,17.8684,0.8,5.122,18.1516,0.988
+smd_072_end,金属端帽,physical,smd,estimated,4.885,17.77,0.854,5.135,18.25,1.064
+smd_072_fillet,弧面焊锡,physical,joints,estimated,4.89,17.6994,0.822,5.13,18.3206,0.9926
+smd_072_land,焊盘,physical,joints,estimated,4.858,17.6994,0.8,5.162,18.3206,0.822
+smd_073,两端贴片 · 本体,physical,smd,photo,4.798,19.8984,0.8,5.022,20.1816,0.988
+smd_073_end,金属端帽,physical,smd,estimated,4.785,19.8,0.854,5.035,20.28,1.064
+smd_073_fillet,弧面焊锡,physical,joints,estimated,4.79,19.7294,0.822,5.03,20.3506,0.9926
+smd_073_land,焊盘,physical,joints,estimated,4.758,19.7294,0.8,5.062,20.3506,0.822
+smd_074,两端贴片 · 本体,physical,smd,photo,7.313,20.413,0.8,7.667,20.687,1.048
+smd_074_end,金属端帽,physical,smd,estimated,7.19,20.4,0.854,7.79,20.7,1.124
+smd_074_fillet,弧面焊锡,physical,joints,estimated,7.1018,20.406,0.822,7.8782,20.694,1.0322
+smd_074_land,焊盘,physical,joints,estimated,7.1018,20.373,0.8,7.8782,20.727,0.822
+smd_075,两端贴片 · 本体,physical,smd,photo,10.723,17.983,0.8,10.997,18.337,1.048
+smd_075_end,金属端帽,physical,smd,estimated,10.71,17.86,0.854,11.01,18.46,1.124
+smd_075_fillet,弧面焊锡,physical,joints,estimated,10.716,17.7718,0.822,11.004,18.5482,1.0322
+smd_075_land,焊盘,physical,joints,estimated,10.683,17.7718,0.8,11.037,18.5482,0.822
+smd_076,两端贴片 · 本体,physical,smd,photo,10.723,19.293,0.8,10.997,19.647,1.048
+smd_076_end,金属端帽,physical,smd,estimated,10.71,19.17,0.854,11.01,19.77,1.124
+smd_076_fillet,弧面焊锡,physical,joints,estimated,10.716,19.0818,0.822,11.004,19.8582,1.0322
+smd_076_land,焊盘,physical,joints,estimated,10.683,19.0818,0.8,11.037,19.8582,0.822
+smd_077,两端贴片 · 本体,physical,smd,photo,5.868,11.9884,0.8,6.092,12.2716,0.988
+smd_077_end,金属端帽,physical,smd,estimated,5.855,11.89,0.854,6.105,12.37,1.064
+smd_077_fillet,弧面焊锡,physical,joints,estimated,5.86,11.8194,0.822,6.1,12.4406,0.9926
+smd_077_land,焊盘,physical,joints,estimated,5.828,11.8194,0.8,6.132,12.4406,0.822
+smd_078,两端贴片 · 本体,physical,smd,photo,5.368,12.9084,0.8,5.592,13.1916,0.988
+smd_078_end,金属端帽,physical,smd,estimated,5.355,12.81,0.854,5.605,13.29,1.064
+smd_078_fillet,弧面焊锡,physical,joints,estimated,5.36,12.7394,0.822,5.6,13.3606,0.9926
+smd_078_land,焊盘,physical,joints,estimated,5.328,12.7394,0.8,5.632,13.3606,0.822
+smd_079,两端贴片 · 本体,physical,smd,photo,18.648,18.1984,0.8,18.872,18.4816,0.988
+smd_079_end,金属端帽,physical,smd,estimated,18.635,18.1,0.854,18.885,18.58,1.064
+smd_079_fillet,弧面焊锡,physical,joints,estimated,18.64,18.0294,0.822,18.88,18.6506,0.9926
+smd_079_land,焊盘,physical,joints,estimated,18.608,18.0294,0.8,18.912,18.6506,0.822
+smd_080,两端贴片 · 本体,physical,smd,photo,18.268,18.2184,0.8,18.492,18.5016,0.988
+smd_080_end,金属端帽,physical,smd,estimated,18.255,18.12,0.854,18.505,18.6,1.064
+smd_080_fillet,弧面焊锡,physical,joints,estimated,18.26,18.0494,0.822,18.5,18.6706,0.9926
+smd_080_land,焊盘,physical,joints,estimated,18.228,18.0494,0.8,18.532,18.6706,0.822
+smd_081,两端贴片 · 本体,physical,smd,photo,19.048,20.2084,0.8,19.272,20.4916,0.988
+smd_081_end,金属端帽,physical,smd,estimated,19.035,20.11,0.854,19.285,20.59,1.064
+smd_081_fillet,弧面焊锡,physical,joints,estimated,19.04,20.0394,0.822,19.28,20.6606,0.9926
+smd_081_land,焊盘,physical,joints,estimated,19.008,20.0394,0.8,19.312,20.6606,0.822
+smd_082,两端贴片 · 本体,physical,smd,photo,16.1184,15.898,0.8,16.4016,16.122,1.008
+smd_082_end,金属端帽,physical,smd,estimated,16.02,15.885,0.854,16.5,16.135,1.084
+smd_082_fillet,弧面焊锡,physical,joints,estimated,15.9494,15.89,0.822,16.5706,16.13,1.0058
+smd_082_land,焊盘,physical,joints,estimated,15.9494,15.858,0.8,16.5706,16.162,0.822
+smd_083,两端贴片 · 本体,physical,smd,photo,5.918,19.3484,0.8,6.142,19.6316,0.988
+smd_083_end,金属端帽,physical,smd,estimated,5.905,19.25,0.854,6.155,19.73,1.064
+smd_083_fillet,弧面焊锡,physical,joints,estimated,5.91,19.1794,0.822,6.15,19.8006,0.9926
+smd_083_land,焊盘,physical,joints,estimated,5.878,19.1794,0.8,6.182,19.8006,0.822
+smd_084,两端贴片 · 本体,physical,smd,photo,5.088,18.8984,0.8,5.312,19.1816,0.988
+smd_084_end,金属端帽,physical,smd,estimated,5.075,18.8,0.854,5.325,19.28,1.064
+smd_084_fillet,弧面焊锡,physical,joints,estimated,5.08,18.7294,0.822,5.32,19.3506,0.9926
+smd_084_land,焊盘,physical,joints,estimated,5.048,18.7294,0.8,5.352,19.3506,0.822
+smd_085,两端贴片 · 本体,physical,smd,photo,7.8284,16.738,0.8,8.1116,16.962,1.008
+smd_085_end,金属端帽,physical,smd,estimated,7.73,16.725,0.854,8.21,16.975,1.084
+smd_085_fillet,弧面焊锡,physical,joints,estimated,7.6594,16.73,0.822,8.2806,16.97,1.0058
+smd_085_land,焊盘,physical,joints,estimated,7.6594,16.698,0.8,8.2806,17.002,0.822
+smd_086,两端贴片 · 本体,physical,smd,photo,9.788,19.5584,0.8,10.012,19.8416,0.988
+smd_086_end,金属端帽,physical,smd,estimated,9.775,19.46,0.854,10.025,19.94,1.064
+smd_086_fillet,弧面焊锡,physical,joints,estimated,9.78,19.3894,0.822,10.02,20.0106,0.9926
+smd_086_land,焊盘,physical,joints,estimated,9.748,19.3894,0.8,10.052,20.0106,0.822
+smd_087,两端贴片 · 本体,physical,smd,photo,10.5084,12.528,0.8,10.7916,12.752,0.988
+smd_087_end,金属端帽,physical,smd,estimated,10.41,12.515,0.854,10.89,12.765,1.064
+smd_087_fillet,弧面焊锡,physical,joints,estimated,10.3394,12.52,0.822,10.9606,12.76,0.9926
+smd_087_land,焊盘,physical,joints,estimated,10.3394,12.488,0.8,10.9606,12.792,0.822
+smd_088,两端贴片 · 本体,physical,smd,photo,10.4884,13.148,0.8,10.7716,13.372,1.008
+smd_088_end,金属端帽,physical,smd,estimated,10.39,13.135,0.854,10.87,13.385,1.084
+smd_088_fillet,弧面焊锡,physical,joints,estimated,10.3194,13.14,0.822,10.9406,13.38,1.0058
+smd_088_land,焊盘,physical,joints,estimated,10.3194,13.108,0.8,10.9406,13.412,0.822
+smd_089,两端贴片 · 本体,physical,smd,photo,10.4884,13.778,0.8,10.7716,14.002,1.008
+smd_089_end,金属端帽,physical,smd,estimated,10.39,13.765,0.854,10.87,14.015,1.084
+smd_089_fillet,弧面焊锡,physical,joints,estimated,10.3194,13.77,0.822,10.9406,14.01,1.0058
+smd_089_land,焊盘,physical,joints,estimated,10.3194,13.738,0.8,10.9406,14.042,0.822
+ic01,接口旁器件 · IC01,physical,smd,photo,15.5,16.45,0.882,18.02,19.37,1.722
+ic01_pins,焊端,physical,joints,estimated,15.3802,16.5791,0.8,18.1398,19.2409,0.882
+ic01_dot,定位点,physical,smd,estimated,15.7708,16.8352,1.722,15.9348,16.9992,1.725
+ic02,接口旁器件 · IC02,physical,smd,photo,12.485,16.775,0.882,14.655,18.245,1.512
+ic02_pins,焊端,physical,joints,estimated,12.3617,16.8859,0.8,14.7783,18.1341,0.882
+ic02_dot,定位点,physical,smd,estimated,12.7068,16.9282,1.512,12.8708,17.0922,1.515
+ic03,接口旁器件 · IC03,physical,smd,photo,15.64,12.33,0.882,17.0,13.71,1.412
+ic03_pins,焊端,physical,joints,estimated,15.5086,12.4663,0.8,17.1314,13.5737,0.882
+ic03_dot,定位点,physical,smd,estimated,15.7484,12.4688,1.412,15.9124,12.6328,1.415
+ic04,接口旁器件 · IC04,physical,smd,photo,6.76,14.695,0.882,8.14,16.225,1.332
+ic04_pins,焊端,physical,joints,estimated,6.6288,14.8105,0.8,8.2712,16.1095,0.882
+ic04_dot,定位点,physical,smd,estimated,6.8712,14.8578,1.332,7.0352,15.0218,1.335
+ic05,接口旁器件 · IC05,physical,smd,photo,7.03,12.66,0.882,8.63,13.86,1.422
+ic05_pins,焊端,physical,joints,estimated,6.901,12.8314,0.8,8.759,13.6886,0.882
+ic05_lid,金属盖沿,physical,smd,photo,7.1,12.73,1.422,8.56,13.79,1.492
+ic06,接口旁器件 · IC06,physical,smd,photo,8.095,17.67,0.882,8.985,20.03,1.102
+ic06_pins,焊端,physical,joints,estimated,7.9589,17.8141,0.8,9.1211,19.8859,0.882
+ic06-1,上表面焊点,physical,smd,photo,8.24,17.94,1.102,8.84,18.7,1.222
+ic061,上表面焊点,physical,smd,photo,8.24,19.0,1.102,8.84,19.76,1.222
+site_0_0,小型焊点,physical,joints,photo,10.62,1.875,0.8,11.16,2.205,0.92
+site_0_1,小型焊点,physical,joints,photo,9.94,1.875,0.8,10.48,2.205,0.92
+site_0_2,小型焊点,physical,joints,photo,9.26,1.875,0.8,9.8,2.205,0.92
+site_1_0,小型焊点,physical,joints,photo,8.18,1.505,0.8,8.72,1.835,0.92
+site_1_1,小型焊点,physical,joints,photo,7.5,1.505,0.8,8.04,1.835,0.92
+site_1_2,小型焊点,physical,joints,photo,6.82,1.505,0.8,7.36,1.835,0.92
+site_2_0,小型焊点,physical,joints,photo,20.655,12.035,0.8,21.125,12.585,1.0
+site_2_1,小型焊点,physical,joints,photo,20.655,12.795,0.8,21.125,13.345,1.0
+site_2_2,小型焊点,physical,joints,photo,20.655,13.555,0.8,21.125,14.105,1.0
+site_2_3,小型焊点,physical,joints,photo,20.655,14.315,0.8,21.125,14.865,1.0
+site_3_0,小型焊点,physical,joints,photo,56.63,9.755,0.8,57.17,10.085,0.92
+site_3_1,小型焊点,physical,joints,photo,56.63,10.515,0.8,57.17,10.845,0.92
+site_3_2,小型焊点,physical,joints,photo,56.63,11.275,0.8,57.17,11.605,0.92
+site_4_0,小型焊点,physical,joints,photo,5.71,9.385,0.8,6.25,9.715,0.92
+site_4_1,小型焊点,physical,joints,photo,5.71,10.145,0.8,6.25,10.475,0.92
+site_4_2,小型焊点,physical,joints,photo,5.71,10.905,0.8,6.25,11.235,0.92
+sticker,正面铭牌 · 复绘,physical,label,photo,42.725,1.79,2.18,72.275,20.31,2.241
+back_id,背面小标 · 复绘,physical,back_label,photo,62.77,2.51,-0.055,69.83,9.55,0.0

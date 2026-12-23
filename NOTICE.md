@@ -6,4 +6,5 @@
 - **PC Anatomy** 的几何生成器用于 ATX 主板、内存、显卡风扇和 PSU 零件，采用 MIT 许可证。[固定上游版本](https://github.com/Yoosseph/pc-anatomy/tree/485a649b697a3e367a611860d278d8de26304e76) · [随模型提供的许可证](atx-ssd/host-platform/vendor/pc-anatomy/LICENSE.txt)
 - **Ramulator 2** 的 DDR5 预设用于时序演示，采用 MIT 许可证。[许可证](atx-ssd/host-platform/vendor/ramulator/LICENSE.txt)
 - **Samsung 990 PRO 2 TB**的外形为按公开照片和数据重建的学习模型，使用原产品型号标识。几何、照片依据和芯片内部推演详见模型的证据记录。[器件与板形依据](ssd-model/board-evidence.md)
+- **长江存储 PC411-1TB-B** 根据实物照片重建。仓库仅提供重建模型和渲染图，铭牌唯一标识已替换。主控版图、裸片堆叠与 PCB 内层均为教学示例。[重建依据与限制](ymtc-pc411-1tb/README.md)
 - 收录的上游技能保留各自的许可证和适用的 NOTICE。[技能来源索引](skills/README.md)

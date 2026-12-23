@@ -19,6 +19,13 @@ try {
   }
   await mkdir(inStage('ssd-model/viewer'))
   await copyFile(at('ssd-model/viewer/THREE-LICENSE.txt'), inStage('ssd-model/viewer/THREE-LICENSE.txt'))
+  const pc411 = 'ymtc-pc411-1tb'
+  await mkdir(inStage(pc411))
+  const pc411Files = [
+    'view.html', 'README.md', 'pc411.glb', 'pc411.step', 'pc411.blend', 'parts.csv', 'survey.json',
+    'placement.json', 'front.png', 'preview.png', 'macro.png', 'detail.png', 'back.png', 'label.png',
+  ]
+  await Promise.all(pc411Files.map(entry => copyFile(at(join(pc411, entry)), inStage(join(pc411, entry)))))
   await cp(at('nvme-power-cycle/dist'), inStage('nvme-power-cycle'), { recursive: true })
   await copyFile(at('nvme-power-cycle/preview.png'), inStage('nvme-power-cycle/preview.png'))
   const atxFiles = [
